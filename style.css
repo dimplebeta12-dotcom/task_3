@@ -1,0 +1,12 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: black;
+  color: white;
+}
+
+#clock {
+  font-size: 60px;
+  margin-top: 40px;
+  letter-spacing: 3px;
+}
